@@ -1,0 +1,32 @@
+STARSHIP CAPTAIN - 24 HOUR FLIGHT PLAN REPORT
+Generated on: 2025-09-30 16:29:26.299654
+
+HOME COORDINATES: X=123.123.99.1, Y=098.098.11.1, Z=456.456.99.9
+
+Start location index: 2487
+
+Total colonized km^2: 1986458
+Number of planets colonized: 1
+Total travel time: 0h 10m 0s
+Total colonization time: 23h 43m 38s
+Total time used (including initial travel): 23h 53m 38s
+Monsters encountered (in route): 0
+
+DETAILED ACTIONS (chronological):
+(Times given as HH:MM:SS offset from mission start)
+
+[00:00:00] MOVE HOME -> IDX 2487  (travel 0h 10m 0s)
+[00:10:00] COLONIZE IDX 2487  (duration 23h 43m 38s)
+
+COLONIZATION DETAILS:
+index,coordX,coordY,coordZ,surface_km2,required_km2,colonize_time_sec
+2487,891.566.58.0,801.124.51.8,610.300.75.2,3972915,1986458,85417.694000
+
+ASSUMPTIONS (brief):
+- Coordinates are in AAA.BBB.CC.D format per axis.
+- Neighboring relations are via linear adjacency in the file (index-1 and index+1).
+- Travel between adjacent nodes: 600s, doubled to 1200s if destination is a monster.
+- Colonization requires floor(surface/2)+1 km^2 (strictly >50%).
+- Colonization speed: 0.043 seconds per km^2.
+
+END OF REPORT
